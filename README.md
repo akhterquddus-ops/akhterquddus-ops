@@ -54,7 +54,7 @@ Raises legacy utility-billing code from the dead. It reads an old Oracle PL/SQL 
 `Python` `Oracle PL/SQL` `Kiro` `MCP` `Property-based testing` `Streamlit`
 
 #### 📱 Karobar360 · [Google Play](https://play.google.com/store/apps/details?id=com.asaandigital.karobar360)
-Karobar360 is an AI-powered Android business app. I built it end-to-end, from concept and architecture through LLM API integration, AI agents and Play Store release.
+A free Android app for shopkeepers and households to keep their khata, installments, committees and daily expenses, with voice entry in Urdu or English. Data stays on the phone. I built it end to end, from concept and design to Play Store release.
 
 #### 🧠 [genai_sql_assistant](https://github.com/akhterquddus-ops/genai_sql_assistant)
 My earlier, simpler text-to-SQL demo on a SQL Server sales database.
