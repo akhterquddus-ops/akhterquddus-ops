@@ -39,6 +39,19 @@ A help desk for DISCO staff and consumers that answers questions from the NEPRA 
 An open-source, tested reference implementation of the same approach on a demo retail database: semantic layer, SQL safety validator, read-only execution and an evaluation harness. With a small local model (qwen2.5-coder:7b), the semantic layer took accuracy from **4/20 to 16/20**, and the validator blocked all **21/21** SQL attacks. Code, tests and results are public.
 
 `Python` `sqlglot` `Ollama` `Streamlit` `pytest` `GitHub Actions`
+#### 🔍 [Loss Lens](https://github.com/akhterquddus-ops/loss-lens) · Global Energy Hackathon 2026
+An AI copilot that shows distribution companies where electricity is being lost or stolen, and which customers are being overbilled. Managers get feeders ranked by loss, a risk-ranked inspection list with plain-English reasons and a field work order (English + Urdu), a fair-billing screen with the refund due, and plain-English questions answered with the SQL behind them.
+
+- **Results on a synthetic utility** (30 feeders, 6,000 smart meters, 92 days): 284 meters flagged for inspection with **100% precision and 99% recall**, all 5 hook-theft feeders ranked in the top 5, and **72/72** overbilled customers found.
+- **Guardrails:** one read-only SELECT on allow-listed tables, **8/8** attack attempts blocked, and a full audit log. A human approves every inspection.
+- **Model-agnostic:** Claude, OpenAI, Gemini or a fully on-premise model via Ollama, and every screen still works offline with no AI key.
+
+`Python` `Streamlit` `DuckDB` `NL-to-SQL` `Ollama` `AMI analytics`
+
+#### 🪦 [Grave Digger](https://github.com/akhterquddus-ops/grave-digger) · Kiroween 2026 · [Live demo](https://grave-digger.streamlit.app)
+Raises legacy utility-billing code from the dead. It reads an old Oracle PL/SQL billing package, explains in plain English what it really does, maps what depends on what, ports it to modern Python, and **proves the port is correct**: property-based tests bill thousands of random customers in Oracle and in Python, and the bills must match to the paisa. The live demo replays 2,006 bills billed by real Oracle. Open source (MIT) · [Demo video](https://youtu.be/KYHCp-cCY8E)
+
+`Python` `Oracle PL/SQL` `Kiro` `MCP` `Property-based testing` `Streamlit`
 
 #### 📱 Karobar360 · [Google Play](https://play.google.com/store/apps/details?id=com.asaandigital.karobar360)
 Karobar360 is an AI-powered Android business app. I built it end-to-end, from concept and architecture through LLM API integration, AI agents and Play Store release.
